@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Signal — Creative Portfolio</title>
+  <meta name="description" content="Editorial creative showcase inspired by minimalist high-contrast aesthetics.">
+  
+  <!-- Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Custom Minimalist Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-follower" id="customCursorFollower"></div>
+
+  <!-- Noise Overlay for Cinematic Texture -->
+  <div class="noise-overlay"></div>
+
+  <!-- Main Grid Layout -->
+  <div class="main-container">
+    
+    <!-- Left Section: Logo & Headline -->
+    <section class="left-section">
+      <div class="logo-wrapper animate-item">
+        <!-- Stylized Q Loop Logo exactly matching the reference layout -->
+        <svg viewBox="0 0 100 100" width="48" height="48" class="portfolio-logo">
+          <!-- Outer circle link -->
+          <path d="M50 15C30.7 15 15 30.7 15 50C15 69.3 30.7 85 50 85C69.3 85 85 69.3 85 50C85 30.7 69.3 15 50 15ZM50 72C37.8 72 28 62.2 28 50C28 41.2 33.1 33.7 40.5 30.2L46.2 38.3C42.4 40.4 40 44.5 40 50C40 55.5 44.5 60 50 60C55.5 60 60 55.5 60 50C60 45.8 57.4 42.2 53.8 40.7L59.5 32.6C65.7 36.1 70 42.6 70 50C70 62.2 60.2 72 50 72Z" fill="#111111"/>
+        </svg>
+      </div>
+
+      <div class="headline-container">
+        <h1 class="headline animate-item">
+          The <span class="serif-bold">signal</span> is <br>already <span class="serif-bold">there</span>
+        </h1>
+      </div>
+
+
+    </section>
+
+    <!-- Right Section: Halftone Wave Graphic -->
+    <section class="right-section animate-wave">
+      <div class="wave-wrapper">
+        <img src="assets/halftone_wave.png" alt="Halftone wave illustration" class="wave-image">
+        <!-- Fade mask to dissolve wave into the off-white background -->
+        <div class="wave-fade-mask"></div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- SHOWCASE PRODUCT SECTION (Crown Inspired) -->
+  <section class="product-showcase-section">
+    <div class="product-container">
+      
+      <!-- Headline & Description -->
+      <div class="product-header">
+        <h2 class="product-title animate-scroll-item">
+          What design looks like<br>when it runs on code
+        </h2>
+        <p class="product-description animate-scroll-item">
+          One portfolio. No templates. No prompt engineering rabbit holes. Giving your projects a bespoke, high-performance layer of visual interaction that actually works.
+        </p>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="product-actions animate-scroll-item">
+        <a href="#" class="btn-showcase btn-showcase-primary magnetic" data-strength="12">Explore Projects</a>
+        <a href="#" class="btn-showcase btn-showcase-secondary magnetic" data-strength="8">Learn more</a>
+      </div>
+
+      <!-- Mockup Browser Visual -->
+      <div class="product-visual-wrapper animate-scroll-item">
+        <div class="browser-mockup">
+          <!-- Window Header (Crown Dots) -->
+          <div class="browser-header">
+            <span class="browser-dot dot-red"></span>
+            <span class="browser-dot dot-yellow"></span>
+            <span class="browser-dot dot-green"></span>
+          </div>
+          <!-- Mockup Image -->
+          <img src="assets/dashboard_showcase.png" alt="Creative coding dashboard template" class="browser-img">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOREVER IN BLOOM SECTION -->
+  <section class="bloom-section">
+    <div class="bloom-container">
+      
+      <!-- Left aligned text block -->
+      <div class="bloom-text-block">
+        <h2 class="bloom-title animate-scroll-item">
+          FOREVER<br>IN BLOOM
+        </h2>
+        <p class="bloom-desc animate-scroll-item">
+          Soft, surreal landscapes turned into interactive interfaces. Digital design for people who want their web experiences a little more beautiful.
+        </p>
+        <div class="bloom-actions animate-scroll-item">
+          <a href="#" class="btn-bloom magnetic" data-strength="10">EXPLORE THE DROP</a>
+        </div>
+      </div>
+
+      <!-- Wide landscape image visual -->
+      <div class="bloom-visual-wrapper animate-scroll-item">
+        <img src="assets/bloom_landscape.png" alt="Surreal pink flower landscape" class="bloom-landscape-img">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SPLIT IMAGE SECTION TWO (Matches Hero Split) -->
+  <div class="main-container split-section-two">
+    <!-- Left Section: Halftone Spiral Graphic -->
+    <section class="right-section animate-wave-two">
+      <div class="wave-wrapper wave-wrapper-two">
+        <img src="assets/halftone_spiral.png" alt="Halftone spiral illustration" class="wave-image">
+        <!-- Fade mask to dissolve wave into the off-white background on the right -->
+        <div class="wave-fade-mask mask-right"></div>
+      </div>
+    </section>
+
+    <!-- Right Section: Headline -->
+    <section class="left-section left-section-two">
+      <div class="headline-container">
+        <h1 class="headline headline-two animate-item-scroll">
+          The <span class="serif-bold">art</span> of <br>invisible <span class="serif-bold">code</span>
+        </h1>
+      </div>
+    </section>
+  </div>
+
+  <!-- SHOWCASE PRODUCT SECTION TWO (Matches Showcase Browser) -->
+  <section class="product-showcase-section showcase-section-two">
+    <div class="product-container">
+      
+      <!-- Headline & Description -->
+      <div class="product-header">
+        <h2 class="product-title animate-scroll-item">
+          What logic looks like<br>when it runs on mobile
+        </h2>
+        <p class="product-description animate-scroll-item">
+          One seamless responsive experience. Designed across viewports. We create interfaces that scale fluidly from massive display screens to pockets.
+        </p>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="product-actions animate-scroll-item">
+        <a href="#" class="btn-showcase btn-showcase-primary magnetic" data-strength="12">Explore Mobile</a>
+        <a href="#" class="btn-showcase btn-showcase-secondary magnetic" data-strength="8">Learn more</a>
+      </div>
+
+      <!-- Mockup Phone Visual -->
+      <div class="product-visual-wrapper animate-scroll-item phone-mockup-wrapper">
+        <div class="phone-mockup">
+          <!-- Phone Speaker & Camera Notch -->
+          <div class="phone-header">
+            <span class="phone-notch"></span>
+          </div>
+          <!-- Mockup Image -->
+          <img src="assets/mobile_showcase.png" alt="Mobile UI mockup template" class="phone-img">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SURREAL METAL LANDSCAPE SECTION (Matches Bloom Landscape) -->
+  <section class="bloom-section bloom-section-two">
+    <div class="bloom-container">
+      
+      <!-- Left aligned text block -->
+      <div class="bloom-text-block">
+        <h2 class="bloom-title animate-scroll-item">
+          LOST<br>IN MOTION
+        </h2>
+        <p class="bloom-desc animate-scroll-item">
+          Deep, liquid chrome reflections turned into digital landscapes. Interfaces for people who want their digital worlds a little deeper.
+        </p>
+        <div class="bloom-actions animate-scroll-item">
+          <a href="#" class="btn-bloom magnetic" data-strength="10">EXPLORE THE WORK</a>
+        </div>
+      </div>
+
+      <!-- Wide landscape image visual -->
+      <div class="bloom-visual-wrapper animate-scroll-item">
+        <img src="assets/chrome_landscape.png" alt="Surreal molten chrome landscape" class="bloom-landscape-img">
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <!-- GSAP Core & Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <!-- Core JavaScript -->
+  <script src="index.js"></script>
+</body>
+</html>
